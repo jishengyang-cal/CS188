@@ -1,2 +1,5 @@
 # CS188
-Berkeley CS188 HW and Projects by common lisp
+Berkeley CS188 Practice and Projects using common lisp
+Some financial implementation included
+
+http://ai.berkeley.edu
