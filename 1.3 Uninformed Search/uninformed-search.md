@@ -220,7 +220,7 @@ $$
 先在 WSL 终端进入本节目录。
 
 ```bash
-cd "/mnt/c/Users/jishe/Desktop/Berkeley EECS/cs188 25fall/1.3 Uninformed Search"
+cd "$(git rev-parse --show-toplevel)/1.3 Uninformed Search"
 sbcl
 ```
 
