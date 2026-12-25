@@ -1,1 +1,4 @@
 *.py
+/.claude/
+/CLAUDE.md
+/AGENTS.md
